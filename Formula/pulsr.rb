@@ -10,19 +10,19 @@ class Pulsr < Formula
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/1337raspberry/pulsr/releases/download/v0.1.3/pulsr-0.1.3-macos-apple-silicon.tar.gz"
-      sha256 "374798fc6aee50e74dd6e3b65144756420f8f6cce78f9d494170f5be4771601a"
+      url "https://github.com/1337raspberry/pulsr/releases/download/v0.1.4/pulsr-0.1.4-macos-apple-silicon.tar.gz"
+      sha256 "bc27d75a6109b1860e7ddce1f4acda950d22cd9b0f85061aaa34d94007a870d4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/1337raspberry/pulsr/releases/download/v0.1.3/pulsr-0.1.3-linux-x86_64.tar.gz"
-      sha256 "40433abdfc9eea02e347316628121979319898d74c46bfaea55073f14862d5f5"
+      url "https://github.com/1337raspberry/pulsr/releases/download/v0.1.4/pulsr-0.1.4-linux-x86_64.tar.gz"
+      sha256 "11ff6c1629684a3226b3d49524f04789615ddebeab604248f105c2c71b70dbfd"
     end
     on_arm do
-      url "https://github.com/1337raspberry/pulsr/releases/download/v0.1.3/pulsr-0.1.3-linux-arm64.tar.gz"
-      sha256 "8a9642c96924377b029cccd114c4b0bc2cb084d09ffb9b9d5485475ab2ef6718"
+      url "https://github.com/1337raspberry/pulsr/releases/download/v0.1.4/pulsr-0.1.4-linux-arm64.tar.gz"
+      sha256 "0fc49c7a73bea124e77cd2ff7527866381abcfe8187aefcfbed845db921a2168"
     end
   end
 
